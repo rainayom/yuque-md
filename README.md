@@ -9,7 +9,7 @@
 Windows 用户下载 release 里的 `yuque-md-1.0.0-windows-x64.zip`，解压后双击 `yuque_md.exe`：
 
 ```
-网址: https://www.yuque.com/zerd-xinghai/cloud/210b333a03cbdf945f32b2bd6d6f14aa
+网址: https://www.yuque.com/yuque/developer/openapi
 输出目录（回车=当前目录）:
 ```
 
@@ -29,8 +29,8 @@ python yuque_md.py <网址> [输出目录]
 
 | 输入 | 行为 |
 | --- | --- |
-| `https://www.yuque.com/<用户>/<知识库>/<doc-slug>` | 只下这一篇，输出 `<标题>.md` |
-| `https://www.yuque.com/<用户>/<知识库>` | 递归下载整个知识库，按目录层级建文件夹 |
+| `https://www.yuque.com/yuque/developer/openapi` | 只下这一篇，输出 `<标题>.md` |
+| `https://www.yuque.com/yuque/developer` | 递归下载整个知识库，按目录层级建文件夹 |
 
 ## 选项
 
@@ -50,10 +50,11 @@ python yuque_md.py <网址> [输出目录]
 ├── README.md                     # 知识库根节点正文
 ├── _目录.md                      # 按层级缩进的索引，带相对链接
 ├── _未下载清单.md                # 失败的篇目（标题 / 网址 / 原因）
-├── day01_Shell脚本编程之基础语法.md
-├── day01_Shell脚本编程之基础语法.assets/
+├── 语雀开放 API 接口文档.md
+├── 语雀开放 API 接口文档.assets/
 │   └── 1763026587198-4847b494-....png
-└── 02_文件与目录/day02_....md
+└── 02_接口说明/
+    └── 06_用户.md
 ```
 
 - 每篇 md 同级建 `<md 文件名>.assets/`，图片改写为 `xxx.assets/文件名`，不依赖网络。

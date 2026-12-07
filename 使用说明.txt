@@ -10,10 +10,10 @@
    yuque_md.exe <网址> [输出目录] [选项]
 
    例：
-   yuque_md.exe https://www.yuque.com/zerd-xinghai/cloud/210b333a03cbdf945f32b2bd6d6f14aa D:\docs
-   yuque_md.exe https://www.yuque.com/zerd-xinghai/cloud D:\docs\cloud
-   yuque_md.exe https://www.yuque.com/zerd-xinghai/cloud D:\docs --workers 8
-   yuque_md.exe https://www.yuque.com/zerd-xinghai/cloud D:\docs --remote
+   yuque_md.exe https://www.yuque.com/yuque/developer/openapi D:\docs
+   yuque_md.exe https://www.yuque.com/yuque/developer D:\docs\developer
+   yuque_md.exe https://www.yuque.com/yuque/developer D:\docs --workers 8
+   yuque_md.exe https://www.yuque.com/yuque/developer D:\docs --remote
    yuque_md.exe --version
    yuque_md.exe --help
 
@@ -21,6 +21,10 @@
 --------------
 文档页：https://www.yuque.com/<用户>/<知识库>/<文档slug>   -> 只下这一篇
 知识库：https://www.yuque.com/<用户>/<知识库>              -> 整库递归下载
+
+示例（语雀官方开发者文档）：
+  单篇  https://www.yuque.com/yuque/developer/openapi
+  整库  https://www.yuque.com/yuque/developer
 
 
 三、选项
@@ -39,12 +43,12 @@
   README.md                        知识库根节点正文（单篇下载时没有这个）
   _目录.md                          按层级缩进的索引，带相对链接
   _未下载清单.md                     失败的篇目（标题 / 网址 / 原因），全成功则没有
-  day01_Shell脚本编程之基础语法.md
-  day01_Shell脚本编程之基础语法.assets/   本文档的图片，正文用相对路径引用
+  语雀开放 API 接口文档.md
+  语雀开放 API 接口文档.assets/              本文档的图片，正文用相对路径引用
      1763026587198-4847b494-....png
-  02_文件与目录/
-     day02_....md
-     day02_....assets/
+  02_接口说明/
+     06_用户.md
+     06_用户.assets/
 
 图片规则：
   - 默认本地：每篇 md 同级建「<文档名>.assets」，正文写成 xxx.assets/文件名，
